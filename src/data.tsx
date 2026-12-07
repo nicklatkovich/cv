@@ -241,9 +241,25 @@ const section1: ResumeBlock[] = [
             development and onboarding.
           </li>
           <li>
-            <b>Side Projects</b>: Game Development (Unity): math-/logic-based
-            games with over 30000 downloads; Web platform for the local Magic:
-            The Gathering community, featuring game statistics and math history.
+            <b>Side Projects</b>:
+            <ul style={{ marginTop: 0 }}>
+              <li>
+                Game Development (Unity): math-/logic-based games with over
+                30000 downloads.
+              </li>
+              <li>
+                Web platform for the local Magic: The Gathering community,
+                featuring game statistics and math history: [
+                <a
+                  href="https://nicklatkovich.github.io/aw-mtg/#/recent-events"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  nicklatkovich.github.io/aw-mtg
+                </a>
+                ].
+              </li>
+            </ul>
           </li>
         </ul>
       </div>
