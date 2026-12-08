@@ -35,9 +35,10 @@ const section1: ResumeBlock[] = [
     content: (
       <>
         <p>
-          Software Engineer specializing in backend development with Node.js and
-          TypeScript, with extensive experience in blockchain technologies and
-          smart contract engineering.
+          Software Engineer with 9+ years of professional experience in software
+          development. Currently specializing in backend engineering with
+          Node.js and TypeScript, with a strong background in blockchain
+          technologies and smart contract development.
         </p>
         <p>
           Experienced in designing and developing backend services, REST APIs,
@@ -52,6 +53,54 @@ const section1: ResumeBlock[] = [
         <p>
           Additional experience in frontend development, Python, C# and Unity.
         </p>
+      </>
+    ),
+  },
+  {
+    title: "Professional Experience",
+    content: (
+      <>
+        <div className="entry">
+          <div className="entry__heading">
+            <h3>ActionScript 3.0 Developer</h3>
+            <span>April 2016 - September 2016 (6 months)</span>
+          </div>
+          <div className="entry__subtitle">Belka Technologies</div>
+          <ul>
+            <li>
+              Maintained existing products, investigated issues, and implemented
+              bug fixes.
+            </li>
+            <li>
+              Introduced automated testing for non-native mobile applications.
+            </li>
+          </ul>
+        </div>
+        <div className="entry">
+          <div className="entry__heading">
+            <h3>Node.JS & Solidity Full-Stack Engineer</h3>
+            <span>December 2017 - December 2026 (9 years)</span>
+          </div>
+          <div className="entry__subtitle">PixelPlex</div>
+          <ul>
+            <li>
+              Worked on projects across multiple domains, including E-commerce,
+              Healthcare, Blockchain, and FinTech.
+            </li>
+            <li>
+              Developed software solutions across backend, frontend, and
+              blockchain technologies.
+            </li>
+            <li>
+              Worked both independently and as part of cross-functional
+              development teams of up to 15 members.
+            </li>
+            <li>
+              Participated in the full software development lifecycle, from
+              implementation to testing and delivery.
+            </li>
+          </ul>
+        </div>
       </>
     ),
   },
@@ -182,29 +231,6 @@ const section1: ResumeBlock[] = [
           </div>
         </div>
       </>
-    ),
-  },
-  {
-    title: "Frontend Development",
-    content: (
-      <ul>
-        <li>
-          <b>Frameworks & Libraries:</b> React (Class Components, Functional
-          Components, Hooks), Redux, Router.
-        </li>
-        <li>
-          <b>Styling:</b> CSS, SCSS.
-        </li>
-        <li>
-          <b>Build Tools:</b> Vite, react-scripts.
-        </li>
-        <li>
-          <b>Graphics:</b> Three.js, WebGL.
-        </li>
-        <li>
-          <b>Other:</b> Browser Extensions, DApps.
-        </li>
-      </ul>
     ),
   },
   {
@@ -361,6 +387,29 @@ const section2 = [
           </ul>
         </div>
       </>
+    ),
+  },
+  {
+    title: "Frontend Development",
+    content: (
+      <ul>
+        <li>
+          <b>Frameworks & Libraries:</b> React (Class Components, Functional
+          Components, Hooks), Redux, Router.
+        </li>
+        <li>
+          <b>Styling:</b> CSS, SCSS.
+        </li>
+        <li>
+          <b>Build Tools:</b> Vite, react-scripts.
+        </li>
+        <li>
+          <b>Graphics:</b> Three.js, WebGL.
+        </li>
+        <li>
+          <b>Other:</b> Browser Extensions, DApps.
+        </li>
+      </ul>
     ),
   },
   {
