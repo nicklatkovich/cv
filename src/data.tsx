@@ -62,22 +62,6 @@ const section1: ResumeBlock[] = [
       <>
         <div className="entry">
           <div className="entry__heading">
-            <h3>ActionScript 3.0 Developer</h3>
-            <span>April 2016 - September 2016 (6 months)</span>
-          </div>
-          <div className="entry__subtitle">Belka Technologies</div>
-          <ul>
-            <li>
-              Maintained existing products, investigated issues, and implemented
-              bug fixes.
-            </li>
-            <li>
-              Introduced automated testing for non-native mobile applications.
-            </li>
-          </ul>
-        </div>
-        <div className="entry">
-          <div className="entry__heading">
             <h3>Node.JS & Solidity Full-Stack Engineer</h3>
             <span>December 2017 - December 2026 (9 years)</span>
           </div>
@@ -98,6 +82,22 @@ const section1: ResumeBlock[] = [
             <li>
               Participated in the full software development lifecycle, from
               implementation to testing and delivery.
+            </li>
+          </ul>
+        </div>
+        <div className="entry">
+          <div className="entry__heading">
+            <h3>ActionScript 3.0 Developer</h3>
+            <span>April 2016 - September 2016 (6 months)</span>
+          </div>
+          <div className="entry__subtitle">Belka Technologies</div>
+          <ul>
+            <li>
+              Maintained existing products, investigated issues, and implemented
+              bug fixes.
+            </li>
+            <li>
+              Introduced automated testing for non-native mobile applications.
             </li>
           </ul>
         </div>
