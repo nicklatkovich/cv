@@ -298,33 +298,35 @@ const section2 = [
     title: "Blockchain Development",
     content: (
       <>
-        <ul>
-          <li>
-            <b>Networks:</b> Ethereum, Bitcoin and other EVM- and UTXO-based
-            blockchains.
-          </li>
-          <li>
-            <b>Web3 Libraries:</b> ethers.js, web3.js, Viem.
-          </li>
-          <li>
-            <b>Development Frameworks:</b> Foundry, Hardhat, Truffle.
-          </li>
-          <li>
-            <b>Libraries & Standards:</b> OpenZeppelin, ERC standards.
-          </li>
-          <li>
-            <b>DeFi:</b> Uniswap V2/V3, decentralized exchanges, staking
-            protocols, auctions, token systems.
-          </li>
-          <li>
-            <b>Infrastructure:</b> Blockchain indexing, smart contract event
-            processing, transaction tracing, backend integration with blockchain
-            networks.
-          </li>
-          <li>
-            <b>Layer 2:</b> L2 solutions and cross-chain bridges.
-          </li>
-        </ul>
+        <div className="entry">
+          <ul>
+            <li>
+              <b>Networks:</b> Ethereum, Bitcoin and other EVM- and UTXO-based
+              blockchains.
+            </li>
+            <li>
+              <b>Web3 Libraries:</b> ethers.js, web3.js, Viem.
+            </li>
+            <li>
+              <b>Development Frameworks:</b> Foundry, Hardhat, Truffle.
+            </li>
+            <li>
+              <b>Libraries & Standards:</b> OpenZeppelin, ERC standards.
+            </li>
+            <li>
+              <b>DeFi:</b> Uniswap V2/V3, decentralized exchanges, staking
+              protocols, auctions, token systems.
+            </li>
+            <li>
+              <b>Infrastructure:</b> Blockchain indexing, smart contract event
+              processing, transaction tracing, backend integration with
+              blockchain networks.
+            </li>
+            <li>
+              <b>Layer 2:</b> L2 solutions and cross-chain bridges.
+            </li>
+          </ul>
+        </div>
         <div className="entry">
           <div className="entry__heading">
             <h3>Blockchain Backend Engineering</h3>
@@ -392,30 +394,32 @@ const section2 = [
   {
     title: "Frontend Development",
     content: (
-      <ul>
-        <li>
-          <b>Frameworks & Libraries:</b> React (Class Components, Functional
-          Components, Hooks), Redux, Router.
-        </li>
-        <li>
-          <b>Styling:</b> CSS, SCSS.
-        </li>
-        <li>
-          <b>Build Tools:</b> Vite, react-scripts.
-        </li>
-        <li>
-          <b>Graphics:</b> Three.js, WebGL.
-        </li>
-        <li>
-          <b>Other:</b> Browser Extensions, DApps.
-        </li>
-      </ul>
+      <div className="entry">
+        <ul>
+          <li>
+            <b>Frameworks & Libraries:</b> React (Class Components, Functional
+            Components, Hooks), Redux, Router.
+          </li>
+          <li>
+            <b>Styling:</b> CSS, SCSS.
+          </li>
+          <li>
+            <b>Build Tools:</b> Vite, react-scripts.
+          </li>
+          <li>
+            <b>Graphics:</b> Three.js, WebGL.
+          </li>
+          <li>
+            <b>Other:</b> Browser Extensions, DApps.
+          </li>
+        </ul>
+      </div>
     ),
   },
   {
     title: "Python",
     content: (
-      <>
+      <div className="entry">
         <ul>
           <li>
             <b>Core:</b> asyncio, threading, multiprocessing.
@@ -430,13 +434,13 @@ const section2 = [
             <b>Other:</b> WebSockets, pip.
           </li>
         </ul>
-      </>
+      </div>
     ),
   },
   {
     title: "C# / .NET / Game Development",
     content: (
-      <>
+      <div className="entry">
         <ul>
           <li>Object-Oriented Programming (OOP).</li>
           {/* <li>SOLID principles.</li> */}
@@ -447,22 +451,24 @@ const section2 = [
           <li>Unity.</li>
           <li>GLSL shaders.</li>
         </ul>
-      </>
+      </div>
     ),
   },
   {
     title: "Languages",
     content: (
-      <ul className="language-list">
-        <li>
-          <span>English</span>
-          <span>Intermediate / B1</span>
-        </li>
-        <li>
-          <span>Russian</span>
-          <span>Native</span>
-        </li>
-      </ul>
+      <div className="entry">
+        <ul className="language-list">
+          <li>
+            <span>English</span>
+            <span>Intermediate / B1</span>
+          </li>
+          <li>
+            <span>Russian</span>
+            <span>Native</span>
+          </li>
+        </ul>
+      </div>
     ),
   },
   // // TAGS EXAMPLE
