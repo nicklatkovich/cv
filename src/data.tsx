@@ -190,7 +190,7 @@ const section1: ResumeBlock[] = [
       <ul>
         <li>
           <b>Frameworks & Libraries:</b> React (Class Components, Functional
-          Components, Hooks), Redux.
+          Components, Hooks), Redux, Router.
         </li>
         <li>
           <b>Styling:</b> CSS, SCSS.
@@ -249,7 +249,7 @@ const section1: ResumeBlock[] = [
               </li>
               <li>
                 Web platform for the local Magic: The Gathering community,
-                featuring game statistics and math history: [
+                featuring game statistics and match history: [
                 <a
                   href="https://nicklatkovich.github.io/aw-mtg/#/recent-events"
                   target="_blank"
